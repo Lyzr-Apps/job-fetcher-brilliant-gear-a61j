@@ -1,0 +1,40 @@
+{
+  "agent_name": "Job Fetcher Agent",
+  "agent_id": "698f3c69755531074f039fc4",
+  "description": "Processes user search filters, queries multiple job platform APIs, aggregates results, removes duplicates, and formats job listings for display and CSV export.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "jobs": [
+      {
+        "job_title": "string",
+        "company": "string",
+        "location": "string",
+        "salary": "string",
+        "posted": "string",
+        "source": "string",
+        "url": "string",
+        "description": "string"
+      }
+    ],
+    "total_count": "number",
+    "search_summary": "string"
+  },
+  "example_response": {
+    "jobs": [
+      {
+        "job_title": "sample string",
+        "company": "sample string",
+        "location": "sample string",
+        "salary": "sample string",
+        "posted": "sample string",
+        "source": "sample string",
+        "url": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "total_count": 0,
+    "search_summary": "sample string"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Search Filters",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "job_fetcher_agent",
+      "type": "Agent",
+      "label": "Job Fetcher Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Job Listings Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "job_fetcher_agent"
+    },
+    {
+      "source": "job_fetcher_agent",
+      "target": "output_node"
+    }
+  ]
+}

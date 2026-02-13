@@ -1,0 +1,8 @@
+{
+  "agents": {
+    "job_fetcher_agent": {
+      "agent_id": "698f3c69755531074f039fc4",
+      "name": "Job Fetcher Agent"
+    }
+  }
+}

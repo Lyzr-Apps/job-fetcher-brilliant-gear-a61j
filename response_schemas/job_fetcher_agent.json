@@ -1,0 +1,11 @@
+{
+  "agent_name": "Job Fetcher Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "jobs": "array of job objects with fields: job_title, company, location, salary, posted, source, url, description",
+    "total_count": "number",
+    "search_summary": "string"
+  }
+}
